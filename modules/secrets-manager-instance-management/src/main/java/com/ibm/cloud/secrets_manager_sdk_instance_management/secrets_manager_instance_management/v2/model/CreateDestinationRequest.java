@@ -19,7 +19,7 @@ import com.ibm.cloud.sdk.core.service.model.GenericModel;
  * Request body for creating a destination.
  *
  * Classes which extend this class:
- * - CreateDestinationRequestIbmCloudDatabaseDestinationPrototype
+ * - CreateDestinationRequestIBMCloudDatabaseDestinationPrototype
  */
 public class CreateDestinationRequest extends GenericModel {
   @SuppressWarnings("unused")
@@ -27,7 +27,7 @@ public class CreateDestinationRequest extends GenericModel {
   protected static java.util.Map<String, Class<?>> discriminatorMapping;
   static {
     discriminatorMapping = new java.util.HashMap<>();
-    discriminatorMapping.put("ibm_cloud_database", CreateDestinationRequestIbmCloudDatabaseDestinationPrototype.class);
+    discriminatorMapping.put("ibm_cloud_database", CreateDestinationRequestIBMCloudDatabaseDestinationPrototype.class);
   }
   /**
    * Destination type.
