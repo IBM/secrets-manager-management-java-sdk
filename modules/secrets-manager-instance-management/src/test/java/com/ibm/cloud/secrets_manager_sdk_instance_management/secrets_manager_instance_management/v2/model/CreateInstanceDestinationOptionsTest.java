@@ -14,7 +14,7 @@
 package com.ibm.cloud.secrets_manager_sdk_instance_management.secrets_manager_instance_management.v2.model;
 
 import com.ibm.cloud.sdk.core.service.model.FileWithMetadata;
-import com.ibm.cloud.secrets_manager_sdk_instance_management.secrets_manager_instance_management.v2.model.CreateDestinationRequestIbmCloudDatabaseDestinationPrototype;
+import com.ibm.cloud.secrets_manager_sdk_instance_management.secrets_manager_instance_management.v2.model.CreateDestinationRequestIBMCloudDatabaseDestinationPrototype;
 import com.ibm.cloud.secrets_manager_sdk_instance_management.secrets_manager_instance_management.v2.model.CreateInstanceDestinationOptions;
 import com.ibm.cloud.secrets_manager_sdk_instance_management.secrets_manager_instance_management.v2.utils.TestUtilities;
 import java.io.InputStream;
@@ -32,7 +32,7 @@ public class CreateInstanceDestinationOptionsTest {
 
   @Test
   public void testCreateInstanceDestinationOptions() throws Throwable {
-    CreateDestinationRequestIbmCloudDatabaseDestinationPrototype createDestinationRequestModel = new CreateDestinationRequestIbmCloudDatabaseDestinationPrototype.Builder()
+    CreateDestinationRequestIBMCloudDatabaseDestinationPrototype createDestinationRequestModel = new CreateDestinationRequestIBMCloudDatabaseDestinationPrototype.Builder()
       .name("testString")
       .type("ibm_cloud_database")
       .description("Production PostgreSQL database")
